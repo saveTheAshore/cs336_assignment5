@@ -166,3 +166,14 @@ cython_debug/
 #.idea/
 
 *.DS_Store
+
+# Project-specific: training artifacts and experiment outputs
+wandb/
+outputs/
+results/
+checkpoints/
+*.pt
+*.pth
+
+# Local Claude Code settings
+.claude/settings.local.json
