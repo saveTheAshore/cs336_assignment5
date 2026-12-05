@@ -175,5 +175,8 @@ checkpoints/
 *.pt
 *.pth
 
+# Course handouts (kept locally, not committed)
+*.pdf
+
 # Local Claude Code settings
 .claude/settings.local.json
